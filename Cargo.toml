@@ -1,6 +1,7 @@
 [package]
 name = "bluetooth-toggle"
-version = "0.1.0"
+version = "0.2.0"
+authors = ["Sam Seyller"]
 edition = "2024"
 
 [dependencies]
@@ -9,3 +10,4 @@ windows = { version = "0.58", features = [
     "Foundation",
     "Foundation_Collections",
 ] }
+clap = { version = "4.5", features = ["derive"] }
